@@ -35,5 +35,621 @@
       "name": "Order DoorDash delivery",
       "target": "https://www.doordash.com/store/taco-express-peabody-peabody-47282984/112302146/"
     }
-  ]
+  ],
+  "sameAs": [
+    "https://www.google.com/maps?cid=2102545735255324937",
+    "https://www.doordash.com/store/taco-express-peabody-peabody-47282984/112302146/",
+    "https://www.grubhub.com/restaurant/taco-express-peabody-58-pulaski-street-peabody/15286648"
+  ],
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Taco Express Peabody menu",
+    "url": "https://www.tacoexpresspeabody.com/",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Three 6\" tacos",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Beef tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pork tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Shrimp tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crispy cod tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order \u00b7 Festive lime slaw"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Mediterranean lamb tacos",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "3 per order \u00b7 Tzatziki, cucumber, tomato & mint"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Rice and beans dinner plate",
+            "description": "Add two sides (rice and beans) to this order.",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.00",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "12\" burritos",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Beef burrito",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken burrito",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pork burrito",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.49",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Shrimp burrito",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crispy cod burrito",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Festive lime slaw"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Rice and beans dinner plate",
+            "description": "Add two sides (rice and beans) to this order.",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.00",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Two 10\" enchiladas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Beef enchiladas",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "2 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken enchiladas",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "2 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pork enchiladas",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "2 per order \u00b7 Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Shrimp enchiladas",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "2 per order"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cod enchiladas",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "2 per order \u00b7 Mango salsa"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Rice and beans dinner plate",
+            "description": "Add two sides (rice and beans) to this order.",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.00",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "10\" quesadillas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Beef quesadilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Beef, cheese & pico"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken quesadilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Chicken, cheese & pico"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pork quesadilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Pork, cheese & pico"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Shrimp quesadilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Shrimp, cheese & pico"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crispy cod quesadilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "21.99",
+              "priceCurrency": "USD"
+            },
+            "description": "1 per order \u00b7 Crispy cod, cheese & pico"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Rice and beans dinner plate",
+            "description": "Add two sides (rice and beans) to this order.",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.00",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Optional sides & extras",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Seasoned Brown Rice",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.49",
+              "priceCurrency": "USD"
+            },
+            "description": "Side of seasoned brown rice."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Black Beans",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.49",
+              "priceCurrency": "USD"
+            },
+            "description": "Black beans on the side."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Refried Beans",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.49",
+              "priceCurrency": "USD"
+            },
+            "description": "Classic refried beans on the side."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Salsa",
+            "offers": {
+              "@type": "Offer",
+              "price": "1.50",
+              "priceCurrency": "USD"
+            },
+            "description": "House-made chunky salsa \u2014 mild or medium."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Pico de Gallo",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Fresh chopped tomato, onion & cilantro."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Tortilla Chips",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.50",
+              "priceCurrency": "USD"
+            },
+            "description": "House-made tortilla chips."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Guacamole",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Fresh guacamole."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Beef",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Chicken",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Pork",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Braised meat"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Shrimp",
+            "offers": {
+              "@type": "Offer",
+              "price": "5.00",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Rice",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Extra scoop of seasoned rice."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Black Beans",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Extra scoop of black beans."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Cheese",
+            "offers": {
+              "@type": "Offer",
+              "price": "1.50",
+              "priceCurrency": "USD"
+            },
+            "description": "Extra cheese blend."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Extra Sour Cream",
+            "offers": {
+              "@type": "Offer",
+              "price": "1.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Extra scoop of sour cream."
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "From the fryer",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "French Fries",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.99",
+              "priceCurrency": "USD"
+            },
+            "description": "Golden fries \u2014 salted, ready for dipping."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Onion Rings",
+            "offers": {
+              "@type": "Offer",
+              "price": "5.99",
+              "priceCurrency": "USD"
+            },
+            "description": "Crispy battered onion rings."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chicken Fingers (6)",
+            "offers": {
+              "@type": "Offer",
+              "price": "12.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Six breaded chicken fingers \u2014 fried golden."
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Jumbo Wings (6)",
+            "offers": {
+              "@type": "Offer",
+              "price": "13.00",
+              "priceCurrency": "USD"
+            },
+            "description": "Six jumbo wings \u2014 buffalo, BBQ, or plain."
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Coca-Cola products",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Mexican Coke",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.99",
+              "priceCurrency": "USD"
+            },
+            "description": "Cane sugar \u00b7 glass bottle"
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Coca-Cola",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Diet Coke",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Coke Zero",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Sprite",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Canada Dry Ginger Ale",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Grape Fanta",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Orange Fanta",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Barq's Root Beer",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Dr Pepper",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Aquafina",
+            "offers": {
+              "@type": "Offer",
+              "price": "2.99",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "San Pellegrino",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.49",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "priceRange": "$$",
+  "servesCuisine": [
+    "Mexican",
+    "Tacos",
+    "Burritos",
+    "Enchiladas",
+    "Quesadillas"
+  ],
+  "acceptsReservations": false,
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 42.541248,
+    "longitude": -70.9237039
+  }
 }
